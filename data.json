@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:40:31",
+ "generated": "2026-11-30T17:22:10",
  "settings": {
   "school_name": "Edwardsville High School",
   "default_day_type": "Regular",
@@ -5490,19 +5490,34 @@
  },
  "announcements": [
   {
-   "date": "November 24, 2026",
+   "date": "November 30, 2026",
+   "title": "Monday’s Mindfulness Moment:",
+   "text": "Coming back after a long break can sometimes feel stressful or exhausting. Today, focus on giving yourself a fresh start instead of worrying about everything ahead. Take a deep breath and remind yourself that you can handle one moment at a time."
+  },
+  {
+   "date": "November 30, 2026",
    "title": "Any Juniors or Seniors interested in applying for the Science National Honors Society",
    "text": "must attend one of the two application meetings, either December 1 st or December 4 th at 2pm in Room 335. Please see Mrs. Burian in Room 331 if you have any questions"
   },
   {
-   "date": "November 24, 2026",
+   "date": "November 30, 2026",
    "title": "TLC,",
    "text": "it's time for our final meeting of 2026. Join us at the JDWC on Wednesday, December 2 at 12:45pm. See you there!"
   },
   {
-   "date": "November 24, 2026",
+   "date": "November 30, 2026",
+   "title": "Interested in Model UN, but didn't have time in the fall?",
+   "text": "Stop by Ms. House's room in A223 for information on how to join for the spring conference! We will meet at 2pm Wednesday, December 2nd in A223 to pick our topics. See you there!"
+  },
+  {
+   "date": "November 30, 2026",
    "title": "Are you in a club that you need volunteer hours for?",
    "text": "You can sign up to help and get some hours in an easy and fun way! The EHS Varsity and JV Dance teams are hosting a regional competition on Saturday, January 2nd. Volunteers have free admission and student volunteers can receive a free meal during the day."
+  },
+  {
+   "date": "November 30, 2026",
+   "title": "Anime Club Meeting!",
+   "text": "Please join us for our next Anime Club meeting on December 1st from 2:00–3:00 p.m. in Room A266! Everyone is welcome, whether you're a longtime anime fan or just curious to check it out! Come hang out, watch some anime, share your favorites, and enjoy some snacks. Snacks will be provided! We hope to see you there!"
   }
  ]
 }
