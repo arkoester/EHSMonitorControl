@@ -1,8 +1,8 @@
-EHS Displays compile - Tue Dec 01, 2026 12:35 AM CST
-Rooms: 594 rows | Courses compiled: 189 | Issues: 0
+EHS Displays compile - Wed Dec 02, 2026 1:56 AM CST
+Rooms: 594 rows | Courses compiled: 189 | Issues: 1
 
-No issues. Every course compiled clean.
+ISSUES (fix in the named file; the wall shows last good data meanwhile):
+Announcements scrape failed (HTTP Error 403: Forbidden) - keeping yesterday's.
 
 186 course(s) have no scope & sequence file yet - their walls show the announcements deck. (2-D Art Seminar; 3-D Art Seminar; AP Art Studio; AP Biology; AP Calculus AB; AP Calculus BC; AP Chemistry; AP Computer Science A PLTW; ... 178 more)
-Announcements: 6 items from the school site (November 30, 2026).
-No changes since last compile - data.json left as is.
+data.json written (daily refresh, no content change).
