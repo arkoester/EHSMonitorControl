@@ -1,4 +1,4 @@
-EHS Displays compile - Sun Dec 13, 2026 7:52 PM CST
+EHS Displays compile - Tue Dec 15, 2026 1:36 AM CST
 Rooms: 594 rows | Courses compiled: 189 | Issues: 1
 
 ISSUES (fix in the named file; the wall shows last good data meanwhile):
